@@ -1,6 +1,8 @@
 ﻿# BuildScope
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
+![Project Status](https://img.shields.io/badge/Status-Early_Development-orange)
+![Builder Kit](https://img.shields.io/badge/Builder_Kit-Specifications_Available-blue)
+![Starter Kit](https://img.shields.io/badge/Starter_Kit-Work_in_Progress-orange)
 > Understand how you build.
 
 Open-source, local-first development analytics toolkit.
@@ -27,10 +29,25 @@ their projects.
 Open specifications, data contracts and AI agent prompts
 for building a customized analytics solution.
 
-### Starter Kit
+### Starter Kit — Work in Progress
 
-Ready-to-use collectors, CLI and analytics dashboard,
-without requiring an AI agent.
+> 🚧 **Currently under development — not yet available for download.**
+
+The Starter Kit will provide a ready-to-use distribution of BuildScope, including:
+
+- Automated development analytics collectors
+- AI agent activity and token tracking
+- Multi-project management
+- Local SQLite storage
+- Interactive analytics dashboard
+- Automated and incremental data updates
+- Cross-platform installation
+
+No AI agent will be required to install or operate the Starter Kit.
+
+The first release will follow the implementation, real-world validation and generalization of the BuildScope reference implementation.
+
+Follow the [roadmap](ROADMAP.md) to track development progress.
 
 ## Core principles
 
@@ -45,13 +62,16 @@ without requiring an AI agent.
 - Modular and extensible
 - Evidence-based analytics
 
-## Project status
+## Project Status
 
-Early development.
-
-The Builder Kit provides the initial specifications.
-The reference implementation and Starter Kit are not
-yet available.
+| Component | Status |
+|---|---|
+| Builder Kit V2 | 🟢 Specifications available |
+| Reference Implementation | 🟡 In development |
+| Analytics Dashboard | 🟡 Design concept available |
+| Starter Kit | 🚧 Work in progress |
+| Public Website | ⚪ Planned |
+| Stable Release | ⚪ Planned |
 
 ## Repository structure
 
