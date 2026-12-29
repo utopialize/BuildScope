@@ -1,0 +1,56 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# JavaScript
+node_modules/
+dist/
+build/
+coverage/
+
+# Local analytics data
+/data/
+/.local/
+/.cache/
+/exports/
+/reports/private/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+config.local.json
+projects.local.json
+*.pem
+*.key
+
+# Private agent logs
+*.jsonl
+!tests/fixtures/**/*.jsonl
+!examples/**/*.jsonl
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Packaging
+/releases/
+/artifacts/
