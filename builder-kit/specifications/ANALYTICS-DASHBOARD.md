@@ -28,3 +28,11 @@ Hiérarchie éditoriale, espaces généreux, contraste, chiffres tabulaires, mic
 
 ## Réception UX
 Tester mobile et desktop, clavier, focus, contraste WCAG AA visé, réduction des animations, graphiques accessibles via tableaux, erreurs réseau local et exports manquants. Vérifier filtres et drill-down sur données réelles et fixtures isolées. Échapper les chaînes issues des sources, ne pas afficher de HTML non fiable. Aucun secret, chemin personnel ou prompt brut. Prévoir volumes importants (pagination, agrégation, chargement différé). Fournir captures si navigateur disponible et signaler tests non exécutés.
+
+## Visual Design System
+
+The official BuildScope visual direction, design tokens,
+component specifications and visual acceptance criteria
+are defined in:
+
+[Dashboard Design System](ANALYTICS-DASHBOARD-DESIGN-SYSTEM.md).
