@@ -9,6 +9,17 @@ BuildScope aims to help developers understand the evolution,
 production, costs, quality and AI-assisted development of
 their projects.
 
+<p align="center">
+  <img src="docs/media/buildscope-dashboard-concept.jpeg"
+       alt="BuildScope Analytics Dashboard Concept"
+       width="100%">
+</p>
+
+<p align="center">
+  <em>Dashboard concept preview — illustrative data.
+  Currently under development.</em>
+</p>
+
 ## Two ways to get started
 
 ### Builder Kit
