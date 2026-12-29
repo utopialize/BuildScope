@@ -1,48 +1,35 @@
-﻿# BuildScope - Roadmap
+﻿# BuildScope — Roadmap
 
-## V0.1 - Proof of Concept
+This roadmap describes proposed sequence, not implementation status. The Builder Kit catalog is not a claim that a capability exists.
 
-- [ ] Import Builder Kit V2 specifications
-- [ ] Implement reference architecture
-- [ ] Implement initial collectors
-- [ ] Implement SQLite storage
-- [ ] Implement CLI
-- [ ] Implement analytics dashboard
-- [ ] Validate on a real project
+## S00.2 — Product foundation and repository boundaries
 
-## V0.2 - Multi-project Validation
+Document the product direction, Community guarantees, public/private boundary, migration gates and release evidence. Commercial details remain private and unapproved.
 
-- [ ] Validate multiple technology stacks
-- [ ] Validate multi-project attribution
-- [ ] Improve data reliability
-- [ ] Remove project-specific assumptions
+## S01 — Capitalization and migration
 
-## V0.3 - Starter Kit Alpha
+After Vermillion-GDAT provides its readiness and audit evidence: review licenses, genericity, contracts, schemas, tests and privacy; integrate a small validated slice without real user data; preserve regression coverage.
 
-- [ ] Generalize reference implementation
-- [ ] Simplify installation
-- [ ] Package portable distribution
-- [ ] Document supported technologies
+## S02 — Multi-profile validation
 
-## V0.4 - Open Source Preview
+Validate supported formats and attribution against multiple distinct technology profiles. Publish coverage and unsupported capabilities from evidence.
 
-- [ ] Review security and privacy
-- [ ] Review dependency licenses
-- [ ] Select project license
-- [ ] Publish GitHub repository
-- [ ] Publish documentation website
-- [ ] Publish interactive demonstration
+## S03 — Runtime and desktop decision
 
-## V0.5 - Community Ready
+Evaluate the actual migrated engine, CLI reuse, desktop shell, IPC/process lifecycle, storage ownership, offline behavior and platform packaging. A prototype informs the decision but does not establish support.
 
-- [ ] Adapter development SDK
-- [ ] Contribution guidelines
-- [ ] Cross-platform CI
-- [ ] Automated releases
+## S04 — Community onboarding and distribution
 
-## V1.0 - Stable Release
+Build an installable workflow only after runtime and data migration are proven. Document installation, upgrades, backup, restore and removal.
 
-- [ ] Stable Builder Kit
-- [ ] Stable Starter Kit
-- [ ] Versioned data contracts
-- [ ] Complete documentation
+## S05 — Community release and Builder Kit refinement
+
+Release only after the [acceptance gates](docs/development/RELEASE-ACCEPTANCE.md) pass. Update Builder Kit from implementation evidence while keeping it generic.
+
+## Later, owner-approved work
+
+Specialized extensions, commercial editions, public website and collaboration follow user validation and separate decisions. Pricing, licensing and release dates are not set.
+
+## Dependencies
+
+S01 gates S02 and the runtime decision. S02 and S03 gate dependable packaging in S04. S04 plus release evidence gate S05. Commercial or collaborative work is not a prerequisite for Community.
